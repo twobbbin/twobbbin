@@ -63,9 +63,13 @@
 **건양대학교 의료IT공학과**
 - 2027.02 졸업 예정
 - GPA: 4.0 / 4.5
+- 주요 전공 과목: 데이터베이스, 자료구조, 알고리즘, Java, 리눅스시스템, 병원업무정보시스템, 인체구조와기
 
-**Backend Developer Training**
-- Java · Spring Boot 기반 백엔드 개발자 양성과정
+**한경닷컴 IT교육센터**
+- AI와 자바(Spring) 풀스택 과정
+- 2026.06.29 ~ 2026.12.21
+- 952시간
+- Java · Spring · RDBMS · Web Development · AI Agent · RAG
 
 <br>
 
@@ -89,9 +93,15 @@
 
 <br>
 
-## 📝 Research
+## 📑 Research & Publications
 
-- ECG 부정맥 분류 관련 학술논문 연구 및 발표
+- **Analysis of the Effects of Preprocessing Filtering Techniques on 1D CNN-based ECG Arrhythmia Classification Performance**
+  - 한국지식정보기술학회 (KKITS), 2026
+  - Conference Paper · First Author · Oral Presentation
+
+- **Human–AI Interaction-Based Real-Time Communication Support System for Sign Language-to-Speech Conversion**
+  - 대한인간공학회 (ESK) 추계학술대회, 2026
+  - Conference Abstract · First Author · Presentation
 
 <br>
 
