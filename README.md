@@ -36,6 +36,7 @@
 
 **AI & Data**
 
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
@@ -56,15 +57,45 @@
 
 <br>
 
-## 🎓 Education & Awards
 
-- 의료IT공학 전공
+## 🎓 Education
+
+**건양대학교 의료IT공학과**
+- 2027.02 졸업 예정
+- GPA: 4.0 / 4.5
+
+**Backend Developer Training**
 - Java · Spring Boot 기반 백엔드 개발자 양성과정
-- 교내 캡스톤 디자인 경진대회 동상
+
+<br>
+
+## 📜 Certifications
+
+| Certification | Organization | Date |
+| :--- | :--- | :--- |
+| 정보처리기사 | 한국산업인력공단 | 2026.09.11 |
+| 빅데이터실무활용능력 1급 | 한국미래인재능력개발원 | 2024.07.21 |
+
+<br>
+
+## 🏆 Awards
+
+| Award | Organization | Date |
+| :--- | :--- | :--- |
+| 제18회 캡스톤 디자인 장려상(3등) | 건양대학교 | 2026.10.22 |
+| 성과전시회 우수상 | 건양대학교 | 2026.01.07 |
+| 미래 신산업 창의융합캠프 창의상 | 가천대학교 | 2025.06.26 |
+| 성과전시회 우수상 | 건양대학교 | 2023.12.29 |
+
+<br>
+
+## 📝 Research
+
 - ECG 부정맥 분류 관련 학술논문 연구 및 발표
 
 <br>
 
+
 ## 📫 Contact
 
-- Email: 이메일 주소 입력
+- Email: iamhyobini@gmail.com
