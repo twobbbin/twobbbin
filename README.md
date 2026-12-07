@@ -1,5 +1,9 @@
 
-# Hi, I'm Hyobin Lee 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=25364B&height=180&text=HYOBIN%20LEE&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Developer%20-%20Medical%20IT%20Engineering&descSize=18&descAlignY=68" width="100%" alt="Hyobin Lee - Backend Developer"/>
+</div>
+
+## 👋 About Me
 
 **Backend Developer | Medical IT Engineering**
 
@@ -7,15 +11,13 @@
 데이터의 정합성과 시스템 간 연계를 중요하게 생각하며,  
 개별 기능을 넘어 하나의 시스템을 구현하는 개발자를 지향합니다.
 
-<br>
-
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
 
 **Backend**
 
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
@@ -42,36 +44,31 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
-<br>
-
 ## 📂 Projects
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **HIPPIE** | MRI 기반 알츠하이머 진단 보조 시스템 | Python, FastAPI, MySQL |
-| **KLens** | 실시간 수어·음성 변환 소통 지원 시스템 | Python, TensorFlow, React |
-| **心刻** | ECG 기반 개인 식별 및 인증 시스템 | Python, Flask, TensorFlow |
-| **STOCK:ON** | 전자결재 기반 스마트 재고·물류 관리 시스템 (개발 중) | Java, Spring Boot, MySQL |
-| **ClearView** | AI 기반 피부질환 진단 및 상담 챗봇 | Python, FastAPI, Rasa |
-| **Smart Mirror** | 라즈베리파이 기반 음성인식 스마트 미러 | JavaScript, Node.js, Linux |
-
-<br>
-
+| Project | Description | Contribution | Tech Stack |
+| :--- | :--- | :--- | :--- |
+| **HIPPIE** | MRI 기반 알츠하이머 진단 보조 시스템 | PL, REST API, DB 및 뷰어 연동 | Python, FastAPI, MySQL |
+| **KLens** | 실시간 수어·음성 변환 소통 지원 시스템 | AI 모델 및 전체 시스템 개발 | Python, TensorFlow, React |
+| **心刻** | ECG 기반 개인 식별 및 인증 시스템 | 생체 인증 및 시스템 개발 | Python, Flask, TensorFlow |
+| **STOCK:ON** | 전자결재 기반 스마트 재고·물류 관리 시스템 (개발 중) | 인증·인가 및 시스템 관리 | Java, Spring Boot, MySQL |
+| **ClearView** | AI 기반 피부질환 진단 및 상담 챗봇 | API 및 서비스 연동 | Python, FastAPI, Rasa |
+| **Smart Mirror** | 라즈베리파이 기반 음성인식 스마트 미러 | 음성인식 및 외부 API 연동 | JavaScript, Node.js, Linux |
 
 ## 🎓 Education
 
 **건양대학교 의료IT공학과**
+
 - 2027.02 졸업 예정
 - GPA: 4.0 / 4.5
-- 주요 전공 과목: 데이터베이스, 자료구조, 알고리즘, Java, 리눅스시스템, 병원업무정보시스템, 인체구조와기
+- 주요 전공 과목: 데이터베이스, 자료구조, 알고리즘, Java, 리눅스시스템, 병원업무정보시스템, 인체구조와기능
 
 **한경닷컴 IT교육센터**
-- AI와 자바(Spring) 풀스택 과정
-- 2026.06.29 ~ 2026.12.21
-- 952시간
-- Java · Spring · RDBMS · Web Development · AI Agent · RAG
 
-<br>
+- AI와 자바(Spring) 풀스택 과정
+- 2026.06.29 ~ 2026.12.21 (수료 예정)
+- 총 952시간
+- Java · Spring · RDBMS · Web Development · AI Agent · RAG
 
 ## 📜 Certifications
 
@@ -80,18 +77,14 @@
 | 정보처리기사 | 한국산업인력공단 | 2026.09.11 |
 | 빅데이터실무활용능력 1급 | 한국미래인재능력개발원 | 2024.07.21 |
 
-<br>
-
 ## 🏆 Awards
 
 | Award | Organization | Date |
 | :--- | :--- | :--- |
-| 제18회 캡스톤 디자인 장려상(3등) | 건양대학교 | 2026.10.22 |
+| 제18회 캡스톤 디자인 장려상(3등) - KLens | 건양대학교 | 2026.10.22 |
 | 성과전시회 우수상 | 건양대학교 | 2026.01.07 |
 | 미래 신산업 창의융합캠프 창의상 | 가천대학교 | 2025.06.26 |
 | 성과전시회 우수상 | 건양대학교 | 2023.12.29 |
-
-<br>
 
 ## 📑 Research & Publications
 
@@ -103,9 +96,7 @@
   - 대한인간공학회 (ESK) 추계학술대회, 2026
   - Conference Abstract · First Author · Presentation
 
-<br>
-
-
 ## 📫 Contact
 
-- Email: iamhyobini@gmail.com
+- Email: [iamhyobini@gmail.com](mailto:iamhyobini@gmail.com)
+
