@@ -49,7 +49,7 @@
 | Project | Description | Contribution | My Tech Stack |
 | :--- | :--- | :--- | :--- |
 | **HIPPIE** | MRI 기반 알츠하이머 진단 보조 시스템 | PL, REST API, DB 및 뷰어 연동 | Python, FastAPI, MySQL, JavaScript, Niivue, Docker |
-| **KLens** | 실시간 수어·음성 변환 소통 지원 시스템 | AI 모델 및 전체 시스템 개발 | Python, TensorFlow, Keras, MediaPipe, WebSocket, React |
+| **KSLens** | 실시간 수어·음성 변환 소통 지원 시스템 | AI 모델 및 전체 시스템 개발 | Python, TensorFlow, Keras, MediaPipe, WebSocket, React |
 | **STOCK:ON** | 전자결재 기반 스마트 재고·물류 관리 시스템 (개발 중) | 인증·인가 및 시스템 관리 | Java, Spring Boot, Spring Security, JWT, MySQL |
 | **ClearView** | AI 기반 피부질환 진단 및 상담 챗봇 | API 및 서비스 연동 | Python, FastAPI, HTML, CSS, JavaScript |
 | **심각(心刻)** | ECG 기반 개인 식별 및 인증 시스템 | 생체 인증 및 시스템 개발 | Python, Flask, TensorFlow, HTML, CSS, JavaScript |
