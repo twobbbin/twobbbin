@@ -53,7 +53,7 @@
 | **[STOCK:ON](https://github.com/twobbbin/StockOn)** | 전자결재 기반 스마트 재고·물류 관리 시스템 | 인증·인가, 시스템 관리, 감사 로그 및 시스템 통합 | Java, Spring Boot, Spring Security, MyBatis, JWT, MySQL |
 | **[ClearView](https://github.com/twobbbin/ClearView)** | AI 기반 피부질환 진단 및 상담 챗봇 | AI 모델 학습, 웹 구현 및 API 연동 | Python, TensorFlow, Keras, FastAPI, HTML, CSS, JavaScript |
 | **심각(心刻)** | ECG 기반 개인 식별 및 인증 시스템 | 생체 인증 및 시스템 개발 | Python, Flask, TensorFlow, HTML, CSS, JavaScript |
-| **Smart Mirror** | 라즈베리파이 기반 음성인식 스마트 미러 | 음성인식 및 외부 API 연동 | JavaScript, Node.js, Linux, Raspberry Pi, Google Assistant API, Spotify API |
+| **[Smart Mirror](https://github.com/twobbbin/SmartMirror)** | 라즈베리파이 기반 음성인식 스마트 미러 | 음성인식 및 외부 API 연동 | JavaScript, Node.js, Linux, Raspberry Pi, Google Assistant API, Spotify API |
 
 ## 🎓 Education
 
