@@ -53,7 +53,7 @@
 | **[HIPPIE](https://github.com/twobbbin/HIPPIE)** | MRI 기반 알츠하이머 진단 보조 시스템 | PL, REST API, DB 및 뷰어 연동 | Python, FastAPI, MySQL, JavaScript, Plotly, Docker |
 | **[KSLens](https://github.com/twobbbin/KSLense)** | 실시간 수어·음성 변환 소통 지원 시스템 | AI 모델 및 전체 시스템 개발 | Python, TensorFlow, Keras, MediaPipe, WebSocket, React |
 | **[STOCK:ON](https://github.com/twobbbin/StockOn)** | 전자결재 기반 스마트 재고·물류 관리 시스템 | 인증·인가, 시스템 관리, 감사 로그 및 시스템 통합 | Java, Spring Boot, Spring Security, MyBatis, JWT, MySQL |
-| **MOOD ON?** | AI 기반 금융 뉴스 감성 분석 및 주가 시각화 서비스 | AI Agent 파이프라인 개발, REST API 및 시스템 연동 | Python, FastAPI, LangChain, Gemini API, MySQL |
+| **[MOODON?](https://github.com/twobbbin/MOOD-ON)** | AI 기반 금융 뉴스 감성 분석 및 주가 시각화 서비스 | AI Agent 파이프라인 개발, REST API 및 시스템 연동 | Python, FastAPI, LangChain, Gemini API, MySQL |
 | **[ClearView](https://github.com/twobbbin/ClearView)** | AI 기반 피부질환 진단 및 상담 챗봇 | AI 모델 학습, 웹 구현 및 API 연동 | Python, TensorFlow, Keras, FastAPI, HTML, CSS, JavaScript |
 | **심각(心刻)** | ECG 기반 개인 식별 및 인증 시스템 | 생체 인증 및 시스템 개발 | Python, Flask, TensorFlow, HTML, CSS, JavaScript |
 | **[SmartMirror](https://github.com/twobbbin/SmartMirror)** | 라즈베리파이 기반 음성인식 스마트 미러 | 음성인식 및 외부 API 연동 | JavaScript, Node.js, Linux, Raspberry Pi, Google Assistant API, Spotify API |
