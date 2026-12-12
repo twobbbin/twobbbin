@@ -48,10 +48,10 @@
 
 | Project | Description | Contribution | My Tech Stack |
 | :--- | :--- | :--- | :--- |
-| **HIPPIE** | MRI 기반 알츠하이머 진단 보조 시스템 | PL, REST API, DB 및 뷰어 연동 | Python, FastAPI, MySQL, JavaScript, Niivue, Docker |
-| **KSLens** | 실시간 수어·음성 변환 소통 지원 시스템 | AI 모델 및 전체 시스템 개발 | Python, TensorFlow, Keras, MediaPipe, WebSocket, React |
-| **STOCK:ON** | 전자결재 기반 스마트 재고·물류 관리 시스템 (개발 중) | 인증·인가 및 시스템 관리 | Java, Spring Boot, Spring Security, JWT, MySQL |
-| **ClearView** | AI 기반 피부질환 진단 및 상담 챗봇 | API 및 서비스 연동 | Python, FastAPI, HTML, CSS, JavaScript |
+| **[HIPPIE](https://github.com/twobbbin/HIPPIE)** | MRI 기반 알츠하이머 진단 보조 시스템 | PL, REST API, DB 및 뷰어 연동 | Python, FastAPI, MySQL, JavaScript, Plotly, Docker |
+| **[KSLens](https://github.com/twobbbin/KSLense)** | 실시간 수어·음성 변환 소통 지원 시스템 | AI 모델 및 전체 시스템 개발 | Python, TensorFlow, Keras, MediaPipe, WebSocket, React |
+| **[STOCK:ON](https://github.com/twobbbin/StockOn)** | 전자결재 기반 스마트 재고·물류 관리 시스템 | 인증·인가, 시스템 관리, 감사 로그 및 시스템 통합 | Java, Spring Boot, Spring Security, MyBatis, JWT, MySQL |
+| **[ClearView](https://github.com/twobbbin/ClearView)** | AI 기반 피부질환 진단 및 상담 챗봇 | AI 모델 학습, 웹 구현 및 API 연동 | Python, TensorFlow, Keras, FastAPI, HTML, CSS, JavaScript |
 | **심각(心刻)** | ECG 기반 개인 식별 및 인증 시스템 | 생체 인증 및 시스템 개발 | Python, Flask, TensorFlow, HTML, CSS, JavaScript |
 | **Smart Mirror** | 라즈베리파이 기반 음성인식 스마트 미러 | 음성인식 및 외부 API 연동 | JavaScript, Node.js, Linux, Raspberry Pi, Google Assistant API, Spotify API |
 
