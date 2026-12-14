@@ -70,7 +70,7 @@
 | **[MOODON?](https://github.com/twobbbin/MOOD-ON)** | AI 기반 금융 뉴스 감성 분석 및 주가 시각화 서비스 | AI Agent 파이프라인 개발, REST API 및 시스템 연동 | Python, FastAPI, LangChain, Gemini API, MySQL |
 | **[ClearView](https://github.com/twobbbin/ClearView)** | AI 기반 피부질환 진단 및 상담 챗봇 | AI 모델 학습, 웹 구현 및 API 연동 | Python, TensorFlow, Keras, FastAPI, HTML, CSS, JavaScript |
 | **심각(心刻)** `Not Public` | ECG 기반 개인 식별 및 인증 시스템 | 생체 인증 및 시스템 개발 | Python, Flask, TensorFlow, HTML, CSS, JavaScript |
-| **[SmartMirror](https://github.com/twobbbin/SmartMirror)** | 라즈베리파이 기반 음성인식 스마트 미러 | 음성인식 및 외부 API 연동 | JavaScript, Node.js, Linux, Raspberry Pi, Google Assistant API, Spotify API |
+| **[SmartMirror](https://github.com/twobbbin/SmartMirror)** | 음성 제어 기반 IoT 스마트 미러 | 음성인식 및 외부 API 연동 | JavaScript, Node.js, Linux, Raspberry Pi, Google Assistant API, Spotify API |
 
 ## 🎓 Education
 
