@@ -1,15 +1,15 @@
-
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=25364B&height=180&text=HYOBIN%20LEE&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Developer%20-%20Medical%20IT%20Engineering&descSize=18&descAlignY=68" width="100%" alt="Hyobin Lee - Backend Developer"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=25364B&height=180&text=HYOBIN%20LEE&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20·%20Medical%20IT%20Engineering&descSize=18&descAlignY=68" width="100%" alt="Hyobin Lee - Software Developer"/>
 </div>
 
 ## 👋 About Me
 
-**Backend Developer | Medical IT Engineering**
+**Software Developer | Medical IT Engineering**
 
-의료 IT를 전공하며 백엔드 개발 역량을 쌓고 있습니다.  
-데이터의 정합성과 시스템 간 연계를 중요하게 생각하며,  
-개별 기능을 넘어 하나의 시스템을 구현하는 개발자를 지향합니다.
+의료 IT를 전공하며 웹 서비스, AI 모델 개발 및 시스템 연동 경험을 쌓았습니다.
+
+데이터의 정합성과 시스템 간 연계를 중요하게 생각하며,
+개별 기능을 넘어 하나의 완성된 서비스를 구현하는 개발자를 지향합니다.
 
 ## 🛠️ Tech Stack
 
@@ -22,19 +22,19 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
-**Database & Infrastructure**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
 **Frontend**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Database & Infrastructure**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 **AI & Data**
 
