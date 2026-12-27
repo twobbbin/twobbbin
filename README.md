@@ -86,7 +86,7 @@
 **한경닷컴 IT교육센터**
 
 - AI와 자바(Spring) 풀스택 과정
-- 2026.06.29 ~ 2026.12.21 (수료 예정)
+- 2026.06.29 ~ 2026.12.21
 - 총 952시간
 - Java · Spring · RDBMS · Web Development · AI Agent · RAG
 
